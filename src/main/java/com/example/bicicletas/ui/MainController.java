@@ -14,7 +14,8 @@ public class MainController {
     @FXML
     private void registrarCliente(ActionEvent event) {
         try {
-            FXMLLoader loader = new FXMLLoader(TallerBicicletasApp.class.getResource("ui/ClienteView.fxml"));
+            // Actualiza la ruta para apuntar correctamente al archivo FXML
+            FXMLLoader loader = new FXMLLoader(TallerBicicletasApp.class.getResource("com.example.bicicletas/ui/ClienteView.fxml"));
             Scene scene = new Scene(loader.load(), 720, 450);
 
             Stage stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
@@ -28,28 +29,78 @@ public class MainController {
 
 
     @FXML
-    private void registrarBicicleta() {
-        mostrar("Pantalla Registrar Bicicleta (pendiente)");
+    private void registrarBicicleta(ActionEvent event) {
+        try {
+            FXMLLoader loader = new FXMLLoader(TallerBicicletasApp.class.getResource("com.example.bicicletas/ui/BicicletaView.fxml"));
+            Scene scene = new Scene(loader.load(), 720, 450);
+
+            Stage stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
+            stage.setScene(scene);
+            stage.setTitle("Registrar Bicicleta");
+
+        } catch (Exception e) {
+            mostrar("Error abriendo BicicletaView: " + e.getMessage());
+        }
     }
 
     @FXML
-    private void registrarMecanico() {
-        mostrar("Pantalla Registrar Mecánico (pendiente)");
+    private void registrarMecanico(ActionEvent event) {
+        try {
+            FXMLLoader loader = new FXMLLoader(TallerBicicletasApp.class.getResource("com.example.bicicletas/ui/MecanicoView.fxml"));
+            Scene scene = new Scene(loader.load(), 720, 450);
+
+            Stage stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
+            stage.setScene(scene);
+            stage.setTitle("Registrar Mecánico");
+
+        } catch (Exception e) {
+            mostrar("Error abriendo MecanicoView: " + e.getMessage());
+        }
     }
 
     @FXML
-    private void nuevaOrden() {
-        mostrar("Pantalla Nueva Orden (pendiente)");
+    private void nuevaOrden(ActionEvent event) {
+        try {
+            FXMLLoader loader = new FXMLLoader(TallerBicicletasApp.class.getResource("com.example.bicicletas/ui/NuevaOrdenView.fxml"));
+            Scene scene = new Scene(loader.load(), 720, 450);
+
+            Stage stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
+            stage.setScene(scene);
+            stage.setTitle("Nueva Orden");
+
+        } catch (Exception e) {
+            mostrar("Error abriendo NuevaOrdenView: " + e.getMessage());
+        }
     }
 
     @FXML
-    private void historial() {
-        mostrar("Historial por Bicicleta (pendiente)");
+    private void historial(ActionEvent event) {
+        try {
+            FXMLLoader loader = new FXMLLoader(TallerBicicletasApp.class.getResource("com.example.bicicletas/ui/HistoricoView.fxml"));
+            Scene scene = new Scene(loader.load(), 720, 450);
+
+            Stage stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
+            stage.setScene(scene);
+            stage.setTitle("Historial de Servicios");
+
+        } catch (Exception e) {
+            mostrar("Error abriendo HistoricoView: " + e.getMessage());
+        }
     }
 
     @FXML
-    private void ordenesPorFecha() {
-        mostrar("Órdenes por Fecha (pendiente)");
+    private void ordenesPorFecha(ActionEvent event) {
+        try {
+            FXMLLoader loader = new FXMLLoader(TallerBicicletasApp.class.getResource("com.example.bicicletas/ui/OrdenesFechaView.fxml"));
+            Scene scene = new Scene(loader.load(), 720, 450);
+
+            Stage stage = (Stage) ((Node) event.getSource()).getScene().getWindow();
+            stage.setScene(scene);
+            stage.setTitle("Órdenes por Fecha");
+
+        } catch (Exception e) {
+            mostrar("Error abriendo OrdenesFechaView: " + e.getMessage());
+        }
     }
 
     private void mostrar(String msg) {

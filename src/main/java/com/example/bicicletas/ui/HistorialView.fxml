@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="com.example.bicicletas.ui.HistorialController" spacing="10" alignment="CENTER">
+    <Label text="Historial de Servicio por Bicicleta"/>
+
+    <TextField fx:id="serialField" promptText="Número de Serial"/>
+    <Button text="Buscar Historial" onAction="#buscarHistorial"/>
+
+    <TableView fx:id="tblHistorial">
+        <columns>
+            <TableColumn text="Fecha" fx:id="colFecha"/>
+            <TableColumn text="Motivo" fx:id="colMotivo"/>
+            <TableColumn text="Trabajo Realizado" fx:id="colTrabajo"/>
+            <TableColumn text="Costo" fx:id="colCosto"/>
+        </columns>
+    </TableView>
+</VBox>

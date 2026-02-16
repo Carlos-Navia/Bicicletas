@@ -28,4 +28,41 @@ public class OrdenServicio {
 
     public Bicicleta getBicicleta() { return bicicleta; }
     public LocalDate getFecha() { return fecha; }
+    public Mecanico getMecanico() { return mecanico; }
+    public double getCosto() { return costo; }
+
+    public void setCosto(double costo) {
+        this.costo = costo;
+    }
+
+    public String getMotivo() { return motivo; }
+    public String getDiagnostico() { return diagnostico; }
+    public String getTrabajo() { return trabajo; }
+
+    @Override
+    public String toString() {
+        return "OrdenServicio{" +
+                "fecha=" + fecha +
+                ", hora=" + hora +
+                ", bicicleta=" + bicicleta.getSerial() +
+                ", mecanico=" + mecanico.getNombre() +
+                ", motivo='" + motivo + '\'' +
+                ", diagnostico='" + diagnostico + '\'' +
+                ", trabajo='" + trabajo + '\'' +
+                ", costo=" + costo +
+                '}';
+    }
+
+    @Override
+    public boolean equals(Object o) {
+        if (this == o) return true;
+        if (o == null || getClass() != o.getClass()) return false;
+        OrdenServicio that = (OrdenServicio) o;
+        return bicicleta.equals(that.bicicleta) && fecha.equals(that.fecha);
+    }
+
+    @Override
+    public int hashCode() {
+        return bicicleta.hashCode() + fecha.hashCode();
+    }
 }

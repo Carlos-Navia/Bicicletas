@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="com.example.bicicletas.ui.OrdenesFechaController" spacing="10" alignment="CENTER">
+    <Label text="Consultar Órdenes por Fecha"/>
+
+    <DatePicker fx:id="fechaPicker"/>
+    <Button text="Buscar Órdenes" onAction="#buscarOrdenesPorFecha"/>
+
+    <TableView fx:id="tblOrdenes">
+        <columns>
+            <TableColumn text="Bicicleta" fx:id="colBicicleta"/>
+            <TableColumn text="Fecha" fx:id="colFecha"/>
+            <TableColumn text="Mecánico" fx:id="colMecanico"/>
+            <TableColumn text="Costo" fx:id="colCosto"/>
+        </columns>
+    </TableView>
+</VBox>

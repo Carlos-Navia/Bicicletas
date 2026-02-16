@@ -17,4 +17,14 @@ public class Cliente {
     public String getIdentificacion() { return identificacion; }
     public String getTelefono() { return telefono; }
     public String getDireccion() { return direccion; }
+
+    @Override
+    public String toString() {
+        return "Cliente{" +
+                "nombre='" + nombre + '\'' +
+                ", identificacion='" + identificacion + '\'' +
+                ", telefono='" + telefono + '\'' +
+                ", direccion='" + direccion + '\'' +
+                '}';
+    }
 }

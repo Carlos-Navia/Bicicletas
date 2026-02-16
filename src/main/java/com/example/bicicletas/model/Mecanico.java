@@ -12,5 +12,15 @@ public class Mecanico {
     }
 
     public String getNombre() { return nombre; }
-}
+    public String getEspecialidad() { return especialidad; }
+    public String getCodigo() { return codigo; }
 
+    @Override
+    public String toString() {
+        return "Mecanico{" +
+                "nombre='" + nombre + '\'' +
+                ", especialidad='" + especialidad + '\'' +
+                ", codigo='" + codigo + '\'' +
+                '}';
+    }
+}

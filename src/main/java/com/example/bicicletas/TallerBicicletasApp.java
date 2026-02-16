@@ -10,10 +10,15 @@ import java.io.IOException;
 public class TallerBicicletasApp extends Application {
     @Override
     public void start(Stage stage) throws IOException {
-        FXMLLoader fxmlLoader = new FXMLLoader(TallerBicicletasApp.class.getResource("ui/MainView.fxml"));
+        // Ruta absoluta desde la carpeta 'resources'
+        FXMLLoader fxmlLoader = new FXMLLoader(getClass().getResource("C:/ActividadRepositorio1/Bicicletas/src/main/resources/MainView.fxml"));
         Scene scene = new Scene(fxmlLoader.load(), 600, 400);
         stage.setTitle("Taller de Bicicletas");
         stage.setScene(scene);
         stage.show();
+    }
+
+    public static void main(String[] args) {
+        launch(args);
     }
 }

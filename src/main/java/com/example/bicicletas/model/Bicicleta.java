@@ -19,4 +19,33 @@ public class Bicicleta {
 
     public String getSerial() { return serial; }
     public Cliente getCliente() { return cliente; }
+    public String getMarca() { return marca; }
+    public String getTipo() { return tipo; }
+    public String getColor() { return color; }
+    public int getAnio() { return anio; }
+
+    @Override
+    public String toString() {
+        return "Bicicleta{" +
+                "serial='" + serial + '\'' +
+                ", marca='" + marca + '\'' +
+                ", tipo='" + tipo + '\'' +
+                ", color='" + color + '\'' +
+                ", anio=" + anio +
+                ", cliente=" + cliente.getNombre() +
+                '}';
+    }
+
+    @Override
+    public boolean equals(Object o) {
+        if (this == o) return true;
+        if (o == null || getClass() != o.getClass()) return false;
+        Bicicleta bicicleta = (Bicicleta) o;
+        return serial.equals(bicicleta.serial);
+    }
+
+    @Override
+    public int hashCode() {
+        return serial.hashCode();
+    }
 }

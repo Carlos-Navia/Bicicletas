@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.*?>
+
+<VBox xmlns:fx="http://javafx.com/fxml" fx:controller="com.example.bicicletas.ui.MecanicoController" spacing="10" alignment="CENTER">
+    <Label text="Registrar Mecánico"/>
+
+    <TextField fx:id="txtNombre" promptText="Nombre"/>
+    <TextField fx:id="txtEspecialidad" promptText="Especialidad"/>
+    <TextField fx:id="txtCodigo" promptText="Código"/>
+
+    <Button text="Registrar Mecánico" onAction="#registrarMecanico"/>
+</VBox>
