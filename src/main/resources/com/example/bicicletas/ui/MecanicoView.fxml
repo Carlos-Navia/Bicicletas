@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            xmlns="http://javafx.com/javafx"
+            fx:controller="com.example.bicicletas.ui.MecanicoController"
+            prefWidth="760" prefHeight="480"
+            stylesheets="@app-theme.css"
+            styleClass="app-root">
+
+    <top>
+        <HBox styleClass="top-bar">
+            <Label text="Registrar mecanico" styleClass="screen-title"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Button text="Volver al menu" onAction="#volverAlMenu" styleClass="btn-secondary"/>
+        </HBox>
+    </top>
+
+    <center>
+        <VBox styleClass="screen-wrapper">
+            <VBox styleClass="card">
+                <Label text="Datos del mecanico" styleClass="section-title"/>
+
+                <GridPane hgap="12" vgap="10">
+                    <columnConstraints>
+                        <ColumnConstraints minWidth="150" halignment="RIGHT"/>
+                        <ColumnConstraints hgrow="ALWAYS"/>
+                    </columnConstraints>
+
+                    <Label text="Nombre:" styleClass="field-label" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                    <TextField fx:id="txtNombre" promptText="Nombre" GridPane.rowIndex="0" GridPane.columnIndex="1" GridPane.hgrow="ALWAYS"/>
+
+                    <Label text="Especialidad:" styleClass="field-label" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                    <ComboBox fx:id="cmbEspecialidad" promptText="Especialidad" GridPane.rowIndex="1" GridPane.columnIndex="1" GridPane.hgrow="ALWAYS"/>
+
+                    <Label text="Codigo:" styleClass="field-label" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                    <TextField fx:id="txtCodigo" promptText="Codigo" GridPane.rowIndex="2" GridPane.columnIndex="1" GridPane.hgrow="ALWAYS"/>
+                </GridPane>
+
+                <HBox spacing="10">
+                    <Button text="Registrar mecanico" onAction="#registrarMecanico"/>
+                </HBox>
+            </VBox>
+        </VBox>
+    </center>
+
+</BorderPane>

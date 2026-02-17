@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            xmlns="http://javafx.com/javafx"
+            fx:controller="com.example.bicicletas.ui.NuevaOrdenController"
+            prefWidth="900" prefHeight="600"
+            stylesheets="@app-theme.css"
+            styleClass="app-root">
+
+    <top>
+        <HBox styleClass="top-bar">
+            <Label text="Nueva Orden de Servicio" styleClass="screen-title"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Button text="Volver al menu" onAction="#volverAlMenu" styleClass="btn-secondary"/>
+        </HBox>
+    </top>
+
+    <center>
+        <ScrollPane fitToWidth="true" hbarPolicy="NEVER">
+            <content>
+                <VBox spacing="16" styleClass="screen-wrapper">
+                    <VBox styleClass="card">
+                        <Label text="Datos de la orden" styleClass="section-title"/>
+
+                        <GridPane hgap="12" vgap="10">
+                            <columnConstraints>
+                                <ColumnConstraints minWidth="160" halignment="RIGHT"/>
+                                <ColumnConstraints hgrow="ALWAYS"/>
+                            </columnConstraints>
+
+                            <Label text="Bicicleta:" styleClass="field-label" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                            <ComboBox fx:id="bicicletaComboBox" promptText="Seleccione bicicleta" GridPane.rowIndex="0" GridPane.columnIndex="1" GridPane.hgrow="ALWAYS"/>
+
+                            <Label text="Mecanico:" styleClass="field-label" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                            <ComboBox fx:id="mecanicoComboBox" promptText="Seleccione mecanico" GridPane.rowIndex="1" GridPane.columnIndex="1" GridPane.hgrow="ALWAYS"/>
+
+                            <Label text="Fecha de ingreso:" styleClass="field-label" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                            <DatePicker fx:id="fechaIngresoPicker" GridPane.rowIndex="2" GridPane.columnIndex="1" GridPane.hgrow="ALWAYS"/>
+
+                            <Label text="Motivo del servicio:" styleClass="field-label" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+                            <TextField fx:id="motivoTextField" promptText="Motivo del servicio" GridPane.rowIndex="3" GridPane.columnIndex="1" GridPane.hgrow="ALWAYS"/>
+
+                            <Label text="Costo:" styleClass="field-label" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+                            <TextField fx:id="costoTextField" promptText="Costo" GridPane.rowIndex="4" GridPane.columnIndex="1" GridPane.hgrow="ALWAYS"/>
+                        </GridPane>
+                    </VBox>
+
+                    <VBox spacing="10" styleClass="card">
+                        <Label text="Detalle tecnico" styleClass="section-title"/>
+
+                        <Label text="Diagnostico" styleClass="field-label"/>
+                        <TextArea fx:id="diagnosticoTextArea" promptText="Diagnostico" prefRowCount="3"/>
+
+                        <Label text="Trabajo realizado" styleClass="field-label"/>
+                        <TextArea fx:id="trabajoTextArea" promptText="Trabajo realizado" prefRowCount="4"/>
+                    </VBox>
+
+                    <HBox spacing="10">
+                        <Button text="Registrar orden" onAction="#registrarOrden"/>
+                    </HBox>
+                </VBox>
+            </content>
+        </ScrollPane>
+    </center>
+
+</BorderPane>

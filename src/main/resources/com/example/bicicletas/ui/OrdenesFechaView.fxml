@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            xmlns="http://javafx.com/javafx"
+            fx:controller="com.example.bicicletas.ui.OrdenesFechaController"
+            prefWidth="940" prefHeight="620"
+            stylesheets="@app-theme.css"
+            styleClass="app-root">
+
+    <top>
+        <HBox styleClass="top-bar">
+            <Label text="Consultar ordenes por fecha" styleClass="screen-title"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Button text="Volver al menu" onAction="#volverAlMenu" styleClass="btn-secondary"/>
+        </HBox>
+    </top>
+
+    <center>
+        <ScrollPane fitToWidth="true" hbarPolicy="NEVER">
+            <content>
+                <VBox spacing="16" styleClass="screen-wrapper">
+                    <VBox spacing="12" styleClass="card" VBox.vgrow="ALWAYS">
+                        <Label text="Consulta por fecha" styleClass="section-title"/>
+
+                        <HBox spacing="10" alignment="CENTER_LEFT">
+                            <DatePicker fx:id="fechaPicker"/>
+                            <Button text="Buscar ordenes" onAction="#buscarOrdenesPorFecha"/>
+                        </HBox>
+
+                        <TableView fx:id="tblOrdenes" prefHeight="260" VBox.vgrow="ALWAYS">
+                            <columns>
+                                <TableColumn text="Bicicleta" fx:id="colBicicleta" prefWidth="130"/>
+                                <TableColumn text="Fecha" fx:id="colFecha" prefWidth="120"/>
+                                <TableColumn text="Mecanico" fx:id="colMecanico" prefWidth="170"/>
+                                <TableColumn text="Costo" fx:id="colCosto" prefWidth="110"/>
+                                <TableColumn text="Estado" fx:id="colEstado" prefWidth="140"/>
+                            </columns>
+                        </TableView>
+
+                        <HBox spacing="10" alignment="CENTER_LEFT">
+                            <ComboBox fx:id="cmbEstado" promptText="Nuevo estado"/>
+                            <Button text="Actualizar estado de orden" onAction="#actualizarEstadoOrden" styleClass="btn-secondary"/>
+                        </HBox>
+                    </VBox>
+
+                    <HBox spacing="10" styleClass="card">
+                        <Label fx:id="lblTotalOrdenes" text="Total ordenes: 0" styleClass="metric-label"/>
+                        <Label fx:id="lblTotalIngresos" text="Total ingresos: 0.00" styleClass="metric-label"/>
+                        <Label fx:id="lblCostoPromedio" text="Costo promedio: 0.00" styleClass="metric-label"/>
+                    </HBox>
+
+                    <HBox spacing="10" alignment="CENTER_LEFT" styleClass="card">
+                        <Label text="Umbral de costo:" styleClass="field-label"/>
+                        <TextField fx:id="txtUmbralAlerta" promptText="Umbral de costo"/>
+                        <Button text="Alertar costos altos" onAction="#alertarCostosAltos" styleClass="btn-warning"/>
+                    </HBox>
+                </VBox>
+            </content>
+        </ScrollPane>
+    </center>
+
+</BorderPane>

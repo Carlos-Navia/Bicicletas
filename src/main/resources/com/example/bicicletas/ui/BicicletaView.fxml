@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            xmlns="http://javafx.com/javafx"
+            fx:controller="com.example.bicicletas.ui.BicicletaController"
+            prefWidth="800" prefHeight="520"
+            stylesheets="@app-theme.css"
+            styleClass="app-root">
+
+    <top>
+        <HBox styleClass="top-bar">
+            <Label text="Registrar bicicleta" styleClass="screen-title"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Button text="Volver al menu" onAction="#volverAlMenu" styleClass="btn-secondary"/>
+        </HBox>
+    </top>
+
+    <center>
+        <VBox styleClass="screen-wrapper">
+            <VBox styleClass="card">
+                <Label text="Datos de la bicicleta" styleClass="section-title"/>
+
+                <GridPane hgap="12" vgap="10">
+                    <columnConstraints>
+                        <ColumnConstraints minWidth="170" halignment="RIGHT"/>
+                        <ColumnConstraints hgrow="ALWAYS"/>
+                    </columnConstraints>
+
+                    <Label text="Numero de serial:" styleClass="field-label" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                    <TextField fx:id="txtSerial" promptText="Numero de serial" GridPane.rowIndex="0" GridPane.columnIndex="1" GridPane.hgrow="ALWAYS"/>
+
+                    <Label text="Marca:" styleClass="field-label" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                    <TextField fx:id="txtMarca" promptText="Marca" GridPane.rowIndex="1" GridPane.columnIndex="1" GridPane.hgrow="ALWAYS"/>
+
+                    <Label text="Tipo de bicicleta:" styleClass="field-label" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                    <ComboBox fx:id="cmbTipo" promptText="Tipo de bicicleta" GridPane.rowIndex="2" GridPane.columnIndex="1" GridPane.hgrow="ALWAYS"/>
+
+                    <Label text="Color:" styleClass="field-label" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+                    <TextField fx:id="txtColor" promptText="Color" GridPane.rowIndex="3" GridPane.columnIndex="1" GridPane.hgrow="ALWAYS"/>
+
+                    <Label text="Anio:" styleClass="field-label" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+                    <TextField fx:id="txtAnio" promptText="Anio" GridPane.rowIndex="4" GridPane.columnIndex="1" GridPane.hgrow="ALWAYS"/>
+
+                    <Label text="Cliente propietario:" styleClass="field-label" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+                    <ComboBox fx:id="cmbClientes" promptText="Cliente propietario" GridPane.rowIndex="5" GridPane.columnIndex="1" GridPane.hgrow="ALWAYS"/>
+                </GridPane>
+
+                <HBox spacing="10">
+                    <Button text="Registrar bicicleta" onAction="#registrarBicicleta"/>
+                </HBox>
+            </VBox>
+        </VBox>
+    </center>
+
+</BorderPane>

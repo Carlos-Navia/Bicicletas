@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            xmlns="http://javafx.com/javafx"
+            fx:controller="com.example.bicicletas.ui.HistorialController"
+            prefWidth="900" prefHeight="560"
+            stylesheets="@app-theme.css"
+            styleClass="app-root">
+
+    <top>
+        <HBox styleClass="top-bar">
+            <Label text="Historial de servicios por bicicleta" styleClass="screen-title"/>
+            <Region HBox.hgrow="ALWAYS"/>
+            <Button text="Volver al menu" onAction="#volverAlMenu" styleClass="btn-secondary"/>
+        </HBox>
+    </top>
+
+    <center>
+        <VBox spacing="16" styleClass="screen-wrapper">
+            <VBox styleClass="card">
+                <Label text="Busqueda" styleClass="section-title"/>
+                <HBox spacing="10" alignment="CENTER_LEFT">
+                    <TextField fx:id="serialField" promptText="Numero de serial" HBox.hgrow="ALWAYS"/>
+                    <Button text="Buscar historial" onAction="#buscarHistorial"/>
+                </HBox>
+            </VBox>
+
+            <VBox styleClass="card" VBox.vgrow="ALWAYS">
+                <Label text="Servicios registrados" styleClass="section-title"/>
+                <TableView fx:id="tblHistorial" prefHeight="320" VBox.vgrow="ALWAYS">
+                    <columns>
+                        <TableColumn text="Fecha" fx:id="colFecha" prefWidth="110"/>
+                        <TableColumn text="Motivo" fx:id="colMotivo" prefWidth="130"/>
+                        <TableColumn text="Diagnostico" fx:id="colDiagnostico" prefWidth="190"/>
+                        <TableColumn text="Trabajo" fx:id="colTrabajo" prefWidth="190"/>
+                        <TableColumn text="Costo" fx:id="colCosto" prefWidth="100"/>
+                    </columns>
+                </TableView>
+            </VBox>
+        </VBox>
+    </center>
+
+</BorderPane>

@@ -1,0 +1,207 @@
+
+
+===== PAGINA 1 =====
+
+ 
+Universidad  del  Quindio  Facultad  de  Ingeniería  Programa  de  Ingeniería  de  Sistemas  y  Computación  Programación  II  
+   
+ 
+ 
+Página  1  de  2   
+A2:  Sistema  de  Gestión  de  Mantenimiento  de  
+Bicicletas
+ 
+ 
+DATOS  GENERALES  ●  Asignatura:  Programación  II  ●  Grupos  de  máximo  3  estudiantes.  ●  Todos  los  integrantes  deben  participar  activamente  y  evidenciar  su  rol  en  el  
+desarrollo
+ 
+de
+ 
+la
+ 
+actividad.
+ 
+ 
+CONTEXTO  Un  taller  de  bicicletas  de  tamaño  mediano  necesita  un  sistema  que  permita  gestionar  los  
+servicios
+ 
+de
+ 
+mantenimiento
+ 
+y
+ 
+reparación
+ 
+realizados
+ 
+a
+ 
+las
+ 
+bicicletas
+ 
+de
+ 
+sus
+ 
+clientes.
+ 
+El
+ 
+objetivo
+ 
+es
+ 
+registrar
+ 
+a
+ 
+los
+ 
+clientes,
+ 
+sus
+ 
+bicicletas,
+ 
+las
+ 
+órdenes
+ 
+de
+ 
+servicio
+ 
+y
+ 
+el
+ 
+historial
+ 
+de
+ 
+diagnósticos,
+ 
+repuestos
+ 
+y
+ 
+trabajos
+ 
+realizados.
+ 
+REQUISITOS
+ 1.  El  sistema  debe  permitir  registrar  clientes,  incluyendo:  nombre  completo,  número  de  
+identiﬁcación,
+ 
+teléfono
+ 
+y
+ 
+dirección.
+ 2.  Registro  de  bicicletas:  a.  Cada  bicicleta  está  asociada  a  un  único  cliente.  b.  Se  deben  registrar  datos  como:  marca,  tipo  (ruta,  MTB,  urbana,  eléctrica,  etc.),  
+color,
+ 
+número
+ 
+de
+ 
+marco/serial,
+ 
+y
+ 
+año
+ 
+(o
+ 
+antigüedad).
+ 3.  Se  deben  crear  órdenes  de  servicio,  cada  una  con:  fecha  de  ingreso,  hora,  bicicleta  
+atendida,
+ 
+mecánico
+ 
+responsable,
+ 
+motivo
+ 
+del
+ 
+servicio,
+ 
+diagnóstico,
+ 
+trabajos
+ 
+realizados
+ 
+y
+ 
+costo
+ 
+total.
+ 4.  Debe  existir  un  listado  de  mecánicos  disponibles,  con:  nombre  completo,  
+especialidad
+ 
+(ej.
+ 
+frenos
+ 
+y
+ 
+transmisión,
+ 
+suspensión,
+ 
+bicicletas
+ 
+eléctricas,
+ 
+etc.)
+ 
+y
+ 
+número
+ 
+de
+ 
+certiﬁcación
+ 
+o
+ 
+código
+ 
+interno.
+ 5.  El  sistema  debe  permitir:  a.  Crear  nuevas  órdenes  de  servicio.  b.  Ver  el  historial  de  servicios  de  una  bicicleta.  c.  Consultar  las  órdenes  programadas  o  ingresadas  en  un  día  especíﬁco.  d.  Diseñar  una  funcionalidad  propia.  
+ACTIVIDAD
+ 
+PROPUESTA
+ 1.  Pensamiento  computacional  (utilizar  todos  los  pasos).   2.  Implementar  el  modelo  (diagrama)  en  Java  con  enfoque  en  POO.  3.  Diseñar  una  interfaz  gráﬁca  en  JavaFX  que  permita:  a.  Registrar  clientes,  bicicletas  y  mecánicos.  
+
+
+===== PAGINA 2 =====
+
+ 
+Universidad  del  Quindio  Facultad  de  Ingeniería  Programa  de  Ingeniería  de  Sistemas  y  Computación  Programación  II  
+   
+ 
+ 
+Página  2  de  2   b.  Crear  nueva  orden  de  servicio  (con  selección  de  bicicleta  y  mecánico).  c.  Ver  historial  de  servicios  por  bicicleta  (búsqueda  por  serial).  d.  Buscar  órdenes  del  día  (por  fecha).  e.  Mostrar  alertas  de  stock  bajo  (si  aplica  la  funcionalidad  propia).  
+ENTREGA  1:  VIDEO  EXPLICATIVO  Cada  grupo  debe  entregar  un  único  vídeo  cumpliendo  estrictamente  las  siguientes  
+condiciones:
+ ●  Duración  máxima:  5  minutos  (velocidad  del  video  1x).  ●  El  video  no  puede  exceder  este  tiempo  en  ningún  momento.  ●  El  video  debe  estar  publicado  en  YouTube,  solo  se  entrega  el  link  publico  del  
+video
+ 
+en
+ 
+el
+ 
+classroom.
+ ●  Debe  tener  audio  y  video.  ●  Deben  verse  claramente  las  caras  de  los  integrantes,  explicando  la  actividad.  ●  Todos  los  integrantes  deben  participar  hablando.  
+ENTREGA  2:  PENSAMIENTO  COMPUTACIONAL  ●  Documento  en  formato  pdf  con  el  desarrollo  del  pensamiento  computacional  
+de
+ 
+la
+ 
+actividad.
+  
